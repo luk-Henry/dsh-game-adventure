@@ -20,7 +20,10 @@
     "cordis.patch.yml",
     "icon.svg",
     "README.md",
-    "LICENSE"
+    "LICENSE",
+    "assets",
+    "icon.png",
+    "screenshots.json"
   ],
   "scripts": {
     "build": "node scripts/build-client.mjs",
