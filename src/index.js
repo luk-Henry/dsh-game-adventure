@@ -1235,6 +1235,9 @@ function apply(ctx) {
   const route = {
     kind: 'prefix',
     path: ROUTE_PATH,
+    // 2026-12 加固（0.1.1）：接入 DSH 宿主的路由级准入检查（engines.dsh >=0.2.3 起生效）。
+    // 没有登录凭据的网页 / 跨站请求在宿主这一层就被拦下，进不到 handler。
+    auth: 'required',
     async handler(req, res) {
       const url = new URL(req.url ?? '/', 'http://localhost')
 
